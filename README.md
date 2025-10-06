@@ -1,5 +1,14 @@
 # layout_flutter
 
+
+# Laporan Praktikum Flutter 2
+**Nama:** Nadyne Rosalia Noer Azizah  
+**NIM:** 2341760142  
+**Kelas:** SIB-3F   
+**Mata Kuliah:** Pemrograman Mobile  
+**Dosen Pengampu:** Ade Ismail S.Kom., M.TI  
+**Prodi:** D-IV Sistem Informasi Bisnis  
+
 ## Praktikum 1: Membangun Layout di Flutter  
 
 **Note:**  
