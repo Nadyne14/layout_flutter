@@ -1,16 +1,57 @@
 # layout_flutter
 
-A new Flutter project.
+## Praktikum 1: Membangun Layout di Flutter  
 
-## Getting Started
+**Note:**  
+Membuat dan menjalankan project Flutter pertama yang menampilkan layout dasar menggunakan widget `Row`, `Column`, dan `Expanded`.  
+Bagian ini menampilkan judul tempat, lokasi, serta ikon bintang dengan teks penilaian di sebelah kanan.
 
-This project is a starting point for a Flutter application.
+![Screenshoot](assets/01.png)
 
-A few resources to get you started if this is your first Flutter project:
+------------
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Praktikum 2: Implementasi Button Row  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+**Note:**  
+Menambahkan tiga tombol sejajar (CALL, ROUTE, SHARE) menggunakan `Row` dan fungsi pembantu `_buildButtonColumn()`.  
+Tiap tombol memiliki ikon dan teks yang berwarna sesuai tema utama aplikasi.
+
+![Screenshoot](assets/02.png)
+
+------------
+
+## Praktikum 3: Implementasi Text Section  
+
+**Note:**  
+Menambahkan deskripsi teks panjang menggunakan widget `Container` dan `Text` dengan properti `softWrap: true`.  
+Teks menjelaskan informasi tentang Ranu Kumbolo dengan tampilan paragraf rapi di bawah tombol.
+
+![Screenshoot](assets/03.png)
+
+------------
+
+## Praktikum 4: Implementasi Image Section  
+
+**Note:**  
+Menambahkan gambar menggunakan `Image.asset()` yang diambil dari folder `images/` dan didaftarkan di `pubspec.yaml`.  
+Gambar ditampilkan dengan lebar penuh menggunakan `BoxFit.cover`, sehingga membentuk tampilan layout lengkap dengan gambar, teks, tombol, dan deskripsi.
+
+![Screenshoot](assets/04.png)
+
+------------
+
+## Hasil Akhir  
+Aplikasi berhasil menampilkan layout lengkap Flutter yang terdiri dari:
+1. Gambar Ranu Kumbolo di bagian atas.  
+2. Judul tempat dan lokasi.  
+3. Tiga tombol aksi (CALL, ROUTE, SHARE).  
+4. Paragraf deskripsi tentang lokasi.
+
+![Screenshoot](assets/final.png)
+
+---
+
+## Catatan Tambahan  
+- Semua bagian layout dibungkus dalam `ListView` agar bisa di-scroll.  
+- Aset gambar ditambahkan ke `pubspec.yaml` dengan indentasi dua spasi.  
+- Setelah menambah aset, jalankan `flutter pub get` agar gambar terbaca dengan benar.
